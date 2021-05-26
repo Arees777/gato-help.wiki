@@ -165,22 +165,7 @@ Links útiles:
 -
 -
 -
-✔ Gatoronron sección de NSFW ✔
 
-
-```g=hentai```
->(Pues.. Ya se imaginan, **esto solo se puede usar en canales marcados como NSFW**)
-
-
-```g=nk```
->(Nekos... **igual solo se puede en canales marcados como NSFW**
->-
->-
->-
->-
->-
->-
->-
 ```FEATURES | EN PROCESO```
 
 
